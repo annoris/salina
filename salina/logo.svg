@@ -1,0 +1,36 @@
+<svg width="180" height="44" viewBox="0 0 180 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>SALINA — Agave &amp; Margarita Atelier</title>
+  <!-- Minimalist Margarita Coupe Isotype -->
+  <g>
+    <!-- Electric Key Lime slice on rim -->
+    <circle cx="29" cy="11.5" r="5.2" fill="#C9F25C" fill-opacity="0.18" stroke="#C9F25C" stroke-width="1.5"/>
+    <path d="M29 6.8V11.5L33.2 13.8" stroke="#C9F25C" stroke-width="1.15" stroke-linecap="round"/>
+    <!-- Coupe glass liquid whisper -->
+    <path d="M9.6 15.2H30.4C29.4 19.8 25.4 22.8 20 22.8C14.6 22.8 10.6 19.8 9.6 15.2Z" fill="#C9F25C" fill-opacity="0.16"/>
+    <!-- Coupe glass rim, bowl, stem & architectural foot -->
+    <path d="M7.5 11.5H32.5C32.5 19.1 27.3 23.6 20 23.6C12.7 23.6 7.5 19.1 7.5 11.5Z" stroke="#F6F2E9" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M20 23.6V36.5" stroke="#F6F2E9" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M12.5 36.5H27.5" stroke="#F6F2E9" stroke-width="1.7" stroke-linecap="round"/>
+    <!-- Golden Reposado smoked salt crystal & Sunset Chili micro-flake -->
+    <path d="M10.5 5.2L12.6 7.3L10.5 9.4L8.4 7.3L10.5 5.2Z" fill="#E4B85C"/>
+    <circle cx="15.4" cy="7.5" r="1.2" fill="#E85D2A"/>
+  </g>
+
+  <!-- SALINA Editorial 100% Vector Wordmark -->
+  <g transform="translate(50, 0)" fill="#F6F2E9">
+    <!-- S -->
+    <path d="M11.6 16.4C10.7 15.1 9 14.3 6.7 14.3C3.6 14.3 1.4 16 1.4 18.4C1.4 20.9 3.4 22 6.5 22.6C9.1 23.1 10 23.9 10 25.4C10 27 8.5 28 6.3 28C4.2 28 2.5 27.1 1.5 25.6L0 27C1.2 29 3.4 30.2 6.3 30.2C9.9 30.2 12.3 28.2 12.3 25.3C12.3 22.6 10.4 21.3 6.9 20.6C4.6 20.2 3.7 19.5 3.7 18.3C3.7 17 4.9 16.3 6.6 16.3C8.3 16.3 9.5 16.9 10.2 17.9L11.6 16.4Z"/>
+    <!-- A -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M25.5 14.4H27.7L33.7 30H31.3L29.9 26.2H23.3L21.9 30H19.5L25.5 14.4ZM26.6 17.4L24.1 24.1H29.1L26.6 17.4Z"/>
+    <!-- L -->
+    <path d="M41.5 14.4H43.7V28H51.3V30H41.5V14.4Z"/>
+    <!-- I -->
+    <path d="M59.2 14.4H61.4V30H59.2V14.4Z"/>
+    <!-- N -->
+    <path d="M70.5 14.4H72.8L81.3 26.3V14.4H83.5V30H81.3L72.7 18V30H70.5V14.4Z"/>
+    <!-- A -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M97.8 14.4H100L106 30H103.6L102.2 26.2H95.6L94.2 30H91.8L97.8 14.4ZM98.9 17.4L96.4 24.1H101.4L98.9 17.4Z"/>
+  </g>
+  <!-- Golden Reposado salt crystal accent -->
+  <path d="M164.5 26.2L166.5 28.2L164.5 30.2L162.5 28.2L164.5 26.2Z" fill="#E4B85C"/>
+</svg>
